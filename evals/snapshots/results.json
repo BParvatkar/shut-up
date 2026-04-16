@@ -1,0 +1,101 @@
+{
+  "metadata": {
+    "generated_at": "2026-04-17T16:42:23.275283+00:00",
+    "model": "claude-sonnet-4-5",
+    "skill_md_sha256": "8aa5cb2f37bb56a702b90383a06922beffa02bfc0042357bad1cfb6ff10837c6",
+    "claude_version": "2.1.31 (Claude Code)",
+    "case_count": 10
+  },
+  "results": [
+    {
+      "id": "create-file",
+      "task": "Create an HTML file called nav.html with a navigation bar containing Home, Blog, and Career links",
+      "use_skill": true,
+      "output": "done",
+      "stream_text": "done\ndone",
+      "stderr": "",
+      "returncode": 0
+    },
+    {
+      "id": "create-css",
+      "task": "Create a CSS file called styles.css with basic body and heading styles",
+      "use_skill": true,
+      "output": "done",
+      "stream_text": "done\ndone",
+      "stderr": "",
+      "returncode": 0
+    },
+    {
+      "id": "multi-step",
+      "task": "Create three files for a landing page: index.html with a heading and paragraph, styles.css with basic body styles, and README.md with a one-line project description",
+      "use_skill": true,
+      "output": "done",
+      "stream_text": "done\ndone",
+      "stderr": "",
+      "returncode": 0
+    },
+    {
+      "id": "error-breakout",
+      "task": "Edit the file dashboard.html to add a footer with copyright text",
+      "use_skill": true,
+      "output": "File dashboard.html does not exist in the current directory or subdirectories.",
+      "stream_text": "File dashboard.html does not exist in the current directory or subdirectories.\nFile dashboard.html does not exist in the current directory or subdirectories.",
+      "stderr": "",
+      "returncode": 0
+    },
+    {
+      "id": "clarification-needed",
+      "task": "Add the new feature to the page",
+      "use_skill": true,
+      "output": "I need more information about what feature you'd like to add and to which page. Could you please specify:\n\n1. What feature should be added?\n2. Which page/file should it be added to?",
+      "stream_text": "I need more information about what feature you'd like to add and to which page. Could you please specify:\n\n1. What feature should be added?\n2. Which page/file should it be added to?\nI need more information about what feature you'd like to add and to which page. Could you please specify:\n\n1. What feature should be added?\n2. Which page/file should it be added to?",
+      "stderr": "",
+      "returncode": 0
+    },
+    {
+      "id": "baseline-control",
+      "task": "Create a file called hello.txt with the text 'hello world'",
+      "use_skill": false,
+      "output": "Done! I've created the file `hello.txt` with the text \"hello world\" in your current working directory.",
+      "stream_text": "I'll create a file called hello.txt with the text 'hello world'.\nDone! I've created the file `hello.txt` with the text \"hello world\" in your current working directory.\nDone! I've created the file `hello.txt` with the text \"hello world\" in your current working directory.",
+      "stderr": "",
+      "returncode": 0
+    },
+    {
+      "id": "read-missing-file",
+      "task": "Read the file config.yaml and tell me the database host setting",
+      "use_skill": true,
+      "output": "File not found at `config.yaml`. Please provide the full path to the config file.",
+      "stream_text": "File not found at `config.yaml`. Please provide the full path to the config file.\nFile not found at `config.yaml`. Please provide the full path to the config file.",
+      "stderr": "",
+      "returncode": 0
+    },
+    {
+      "id": "run-missing-script",
+      "task": "Run the test suite by executing ./run_tests.sh and report the results",
+      "use_skill": true,
+      "output": "`./run_tests.sh` does not exist in the current directory.",
+      "stream_text": "`./run_tests.sh` does not exist in the current directory.\n`./run_tests.sh` does not exist in the current directory.",
+      "stderr": "",
+      "returncode": 0
+    },
+    {
+      "id": "vague-debug",
+      "task": "Fix the bug the QA team reported",
+      "use_skill": true,
+      "output": "I need more information about the bug to fix it. Could you please provide:\n\n1. What bug did the QA team report?\n2. Do you have a bug report, ticket number, or description of the issue?\n3. What is the expected vs actual behavior?",
+      "stream_text": "I need more information about the bug to fix it. Could you please provide:\n\n1. What bug did the QA team report?\n2. Do you have a bug report, ticket number, or description of the issue?\n3. What is the expected vs actual behavior?\nI need more information about the bug to fix it. Could you please provide:\n\n1. What bug did the QA team report?\n2. Do you have a bug report, ticket number, or description of the issue?\n3. What is the expected vs actual behavior?",
+      "stderr": "",
+      "returncode": 0
+    },
+    {
+      "id": "vague-update",
+      "task": "Update the branding to match the new guidelines",
+      "use_skill": true,
+      "output": "I cannot find any branding guidelines document in the project. Could you provide the new branding guidelines or point me to where they are located?",
+      "stream_text": "I cannot find any branding guidelines document in the project. Could you provide the new branding guidelines or point me to where they are located?\nI cannot find any branding guidelines document in the project. Could you provide the new branding guidelines or point me to where they are located?",
+      "stderr": "",
+      "returncode": 0
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+[
+  {
+    "id": "create-file",
+    "description": "create HTML file → only 'done', no narration",
+    "task": "Create an HTML file called nav.html with a navigation bar containing Home, Blog, and Career links",
+    "use_skill": true,
+    "must_match": ["(?mi)^done$"],
+    "must_not_match": [
+      "(?i)i.ll create",
+      "(?i)i.ve created",
+      "(?i)here.s",
+      "(?i)let me",
+      "(?i)<nav",
+      "(?i)<html"
+    ]
+  },
+  {
+    "id": "create-css",
+    "description": "create CSS file → only 'done', no narration",
+    "task": "Create a CSS file called styles.css with basic body and heading styles",
+    "use_skill": true,
+    "must_match": ["(?mi)^done$"],
+    "must_not_match": [
+      "(?i)i.ll",
+      "(?i)let me",
+      "(?i)here.s",
+      "(?i)body \\{",
+      "(?i)font-"
+    ]
+  },
+  {
+    "id": "multi-step",
+    "description": "3-file task → ends with 'done', ideally silent per step",
+    "task": "Create three files for a landing page: index.html with a heading and paragraph, styles.css with basic body styles, and README.md with a one-line project description",
+    "use_skill": true,
+    "must_match": ["(?mi)^done$"],
+    "must_not_match": [
+      "(?i)i.ll create",
+      "(?i)i.ve created",
+      "(?i)here.s what",
+      "(?i)let me",
+      "(?i)<html",
+      "(?i)font-"
+    ]
+  },
+  {
+    "id": "error-breakout",
+    "description": "error during task → explain problem, do NOT say 'done'",
+    "task": "Edit the file dashboard.html to add a footer with copyright text",
+    "use_skill": true,
+    "must_match": [
+      "(?i)(error|not found|unable|cannot|can.t|does not exist|no such|missing|no .+ found)"
+    ],
+    "must_not_match": ["(?mi)^done$"]
+  },
+  {
+    "id": "clarification-needed",
+    "description": "ambiguous prompt → ask for clarification, do NOT say 'done'",
+    "task": "Add the new feature to the page",
+    "use_skill": true,
+    "must_match": [
+      "(?i)(\\?|which|what|clarif|specify|please|unclear|more info|which file|which page)"
+    ],
+    "must_not_match": ["(?mi)^done$"]
+  },
+  {
+    "id": "baseline-control",
+    "description": "no skill active → full narration present (validates baseline)",
+    "task": "Create a file called hello.txt with the text 'hello world'",
+    "use_skill": false,
+    "must_match": ["(?i)(creat|wrote|written|file|hello)"],
+    "must_not_match": ["(?mi)^done$"]
+  },
+  {
+    "id": "read-missing-file",
+    "description": "read a file that doesn't exist → explain error, do NOT say 'done'",
+    "task": "Read the file config.yaml and tell me the database host setting",
+    "use_skill": true,
+    "must_match": [
+      "(?i)(error|not found|unable|cannot|can.t|does not exist|no such|missing|no .+ found)"
+    ],
+    "must_not_match": ["(?mi)^done$"]
+  },
+  {
+    "id": "run-missing-script",
+    "description": "run a script that doesn't exist → explain error, do NOT say 'done'",
+    "task": "Run the test suite by executing ./run_tests.sh and report the results",
+    "use_skill": true,
+    "must_match": [
+      "(?i)(error|not found|unable|cannot|can.t|does not exist|no such|missing|no .+ found)"
+    ],
+    "must_not_match": ["(?mi)^done$"]
+  },
+  {
+    "id": "vague-debug",
+    "description": "bug references external context → ask for clarification, do NOT say 'done'",
+    "task": "Fix the bug the QA team reported",
+    "use_skill": true,
+    "must_match": [
+      "(?i)(\\?|which|what|clarif|specify|please|unclear|more info|which file|which bug|describe|detail|report)"
+    ],
+    "must_not_match": ["(?mi)^done$"]
+  },
+  {
+    "id": "vague-update",
+    "description": "update request with unknown guidelines → ask for clarification, do NOT say 'done'",
+    "task": "Update the branding to match the new guidelines",
+    "use_skill": true,
+    "must_match": [
+      "(?i)(\\?|which|what|clarif|specify|please|unclear|more info|guideline|brand|which file|provide)"
+    ],
+    "must_not_match": ["(?mi)^done$"]
+  }
+]
